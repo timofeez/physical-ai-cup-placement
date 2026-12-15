@@ -1,0 +1,33 @@
+[
+  {
+    "light": {
+      "key_light": {
+        "diffuse": [
+          0.72,
+          0.72,
+          0.72
+        ]
+      }
+    }
+  },
+  {
+    "camera": {
+      "overview": {
+        "fovy": [
+          52
+        ]
+      }
+    }
+  },
+  {
+    "geom": {
+      "table_top": {
+        "friction": [
+          0.85,
+          0.01,
+          0.001
+        ]
+      }
+    }
+  }
+]

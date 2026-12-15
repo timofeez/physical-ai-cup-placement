@@ -1,0 +1,2 @@
+seed,goal_slot,success,steps,reward,failure
+60021,0,False,1000,-20.87758232620556,timeout

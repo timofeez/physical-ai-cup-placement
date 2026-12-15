@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "ppo",
+    "seed": 50000,
+    "failure": "timeout",
+    "closest_grasp_m": 0.018393933903948244,
+    "cup_lift_m": 0.015620668595922926,
+    "max_cup_xy_m": 0.30843759354737016,
+    "closest_goal_m": 0.06932426373525359
+  },
+  {
+    "variant": "ppo",
+    "seed": 50001,
+    "failure": "timeout",
+    "closest_grasp_m": 0.06132808343921224,
+    "cup_lift_m": -0.0004607458142365517,
+    "max_cup_xy_m": 0.1402684949869874,
+    "closest_goal_m": 0.2927852948499674
+  },
+  {
+    "variant": "ppo",
+    "seed": 50002,
+    "failure": "timeout",
+    "closest_grasp_m": 0.06870206108877484,
+    "cup_lift_m": -0.003179288855128304,
+    "max_cup_xy_m": 0.07107410156351551,
+    "closest_goal_m": 0.3077077020908454
+  },
+  {
+    "variant": "ppo_lr_half",
+    "seed": 50000,
+    "failure": "timeout",
+    "closest_grasp_m": 0.09610925787197105,
+    "cup_lift_m": -0.005755413552782862,
+    "max_cup_xy_m": 0.03775426899341743,
+    "closest_goal_m": 0.2927217119035531
+  },
+  {
+    "variant": "ppo_lr_half",
+    "seed": 50001,
+    "failure": "timeout",
+    "closest_grasp_m": 0.082560599742065,
+    "cup_lift_m": -0.0057609281402234425,
+    "max_cup_xy_m": 0.03658370292136478,
+    "closest_goal_m": 0.2993536115887486
+  },
+  {
+    "variant": "ppo_lr_half",
+    "seed": 50002,
+    "failure": "timeout",
+    "closest_grasp_m": 0.086337549965653,
+    "cup_lift_m": -0.005756765138771602,
+    "max_cup_xy_m": 0.038891977600815475,
+    "closest_goal_m": 0.28754757041588513
+  }
+]
