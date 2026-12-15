@@ -81,7 +81,7 @@ python - <<'PY'
 import json
 from pathlib import Path
 
-root = Path("/submission")
+root = Path.cwd()
 submission = json.loads((root / "submission.example.json").read_text())
 submission["models"][0].update(
     rl="runs/ppo_reset_recovery/normal_1.00/last.zip",

@@ -27,8 +27,8 @@ python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind rl \
   --checkpoint "$expert" --episodes 50 --seed 50000 --out "$run/rl_recovery_dev.json"
 check_admission "$run/rl_recovery_dev.json"
 python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind rl \
-  --checkpoint "$expert" --episodes 50 --seed 60000 --out "$run/rl_recovery_final.json"
-check_admission "$run/rl_recovery_final.json"
+  --checkpoint "$expert" --episodes 50 --seed 60000 --out "$run/rl_recovery_held.json"
+check_admission "$run/rl_recovery_held.json"
 
 python -m physical_ai.data --robot ur5e --task cup_plate --checkpoint "$expert" \
   --out "$data/train" --episodes 100 --seed 1000 --max-attempts 500

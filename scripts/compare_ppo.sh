@@ -51,8 +51,8 @@ PY
 [[ -s "$expert" && -s "${expert%.zip}.json" ]]
 
 python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind rl \
-  --checkpoint "$expert" --episodes 50 --seed 60000 --out "$run_dir/rl_final.json"
-python -c 'import json, sys; rate = json.load(open(sys.argv[1]))["success_rate"]; sys.exit(0 if rate >= 0.8 else "Expert failed the held-out admission check")' "$run_dir/rl_final.json"
+  --checkpoint "$expert" --episodes 50 --seed 60000 --out "$run_dir/rl_held.json"
+python -c 'import json, sys; rate = json.load(open(sys.argv[1]))["success_rate"]; sys.exit(0 if rate >= 0.8 else "Expert failed the held-out admission check")' "$run_dir/rl_held.json"
 
 python -m physical_ai.data --robot ur5e --task cup_plate --checkpoint "$expert" \
   --out "$data_dir/train" --episodes 100 --seed 1000 --max-attempts 500
